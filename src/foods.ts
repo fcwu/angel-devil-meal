@@ -60,7 +60,7 @@ export const ANGEL_FOODS: Food[] = [
   { id: 'egg', name: '全蛋', emoji: '🥚', icon: 'egg-whole', portion: '1 顆', kcal: 75, group: 'protein' },
   { id: 'egg-white', name: '蛋白', emoji: '🥚', icon: 'egg-white', portion: '1 顆份', kcal: 17, group: 'protein' },
   { id: 'tofu', name: '豆腐', emoji: '🧈', portion: '半盒', kcal: 90, group: 'protein' },
-  { id: 'greens', name: '燙青菜', emoji: '🥬', portion: '1 盤', kcal: 30, group: 'veg' },
+  { id: 'greens', name: '炒青菜', emoji: '🥬', portion: '1 盤', kcal: 80, group: 'veg' },
   { id: 'broccoli', name: '花椰菜', emoji: '🥦', portion: '1 盤', kcal: 35, group: 'veg' },
   { id: 'tea', name: '無糖茶', emoji: '🍵', portion: '1 杯', kcal: 0, group: 'drink' },
   { id: 'coffee', name: '咖啡', emoji: '☕', portion: '黑咖啡 1 杯', kcal: 5, group: 'drink' },
