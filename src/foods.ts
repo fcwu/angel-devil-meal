@@ -70,13 +70,6 @@ export const ANGEL_FOODS: Food[] = [
   { id: 'soy-milk', name: '豆漿', emoji: '🥛', icon: 'soy-milk', portion: '無糖 1 杯', kcal: 100, group: 'drink' },
 ]
 
-// 預設惡魔餐：漢堡 + 薯條 + 可樂
-export const DEVIL_STARTER: Record<string, number> = {
-  burger: 1,
-  fries: 1,
-  cola: 1,
-}
-
 // 快走約每分鐘消耗 4 大卡（以 60 公斤成人估算）
 export const KCAL_PER_WALK_MINUTE = 4
 export const GRAMS_PER_SUGAR_CUBE = 4

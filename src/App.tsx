@@ -3,7 +3,7 @@ import Panel from './Panel'
 import BmrBar from './BmrBar'
 import { loadBmr, saveBmr } from './bmr'
 import {
-  ANGEL_FOODS, DEVIL_FOODS, DEVIL_STARTER,
+  ANGEL_FOODS, DEVIL_FOODS,
   GRAMS_PER_SUGAR_CUBE, KCAL_PER_KG, KCAL_PER_WALK_MINUTE,
   type Food,
 } from './foods'
@@ -25,7 +25,7 @@ const walkTime = (kcal: number) => {
 }
 
 export default function App() {
-  const [devil, setDevil] = useState<Counts>(DEVIL_STARTER)
+  const [devil, setDevil] = useState<Counts>({})
   const [angel, setAngel] = useState<Counts>({})
   const [bmr, setBmr] = useState<number | null>(loadBmr)
 
