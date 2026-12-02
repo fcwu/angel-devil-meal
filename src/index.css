@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-marker: "LXGW WenKai TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  --color-board: #fbfbf7;
+  --color-frame: #c7ccd3;
+  --color-ink: #2b2d33;
+  --color-ink-muted: #6b7079;
+  --color-devil: #c0262d;
+  --color-devil-soft: #fdecec;
+  --color-devil-deep: #6d1b3b;
+  --color-angel: #1f8a5b;
+  --color-angel-soft: #e9f7ef;
+  --color-halo: #e7b416;
+}
+
+html {
+  background: #e9ebee;
+  color: var(--color-ink);
+  font-family: var(--font-marker);
+  -webkit-tap-highlight-color: transparent;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.4); opacity: 0; }
+  70% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.animate-pop { animation: pop 0.35s ease-out both; }
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-8deg); }
+  75% { transform: rotate(8deg); }
+}
+.animate-wiggle { animation: wiggle 0.5s ease-in-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pop, .animate-wiggle { animation: none; }
+  * { transition: none !important; }
+}
