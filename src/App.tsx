@@ -51,7 +51,7 @@ export default function App() {
     const url = window.location.href
     try {
       if (navigator.share) {
-        await navigator.share({ title: '天使與惡魔的餐盤', text, url })
+        await navigator.share({ title: '美食停看聽', text, url })
         return
       }
       await navigator.clipboard.writeText(`${text}\n${url}`)
