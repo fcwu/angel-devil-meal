@@ -6,6 +6,9 @@ export function calcBmr(sex: Sex, age: number, heightCm: number, weightKg: numbe
   return Math.round(sex === 'male' ? base + 5 : base - 161)
 }
 
+// 還沒填基礎代謝率時，先用這個數字算百分比（營養標示的每日參考熱量）
+export const DEFAULT_DAILY_KCAL = 2000
+
 export const BMR_MIN = 800
 export const BMR_MAX = 3500
 

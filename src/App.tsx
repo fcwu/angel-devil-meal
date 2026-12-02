@@ -148,7 +148,17 @@ export default function App() {
           </section>
         )}
 
-        <p className="text-center text-xs text-ink-muted mt-6">熱量為約略值，實際依份量與做法不同。</p>
+        {/* QR Code：讓看到的人掃描來體驗 */}
+        <figure className="mt-8 flex flex-col items-center">
+          <img src="/qr.svg" alt="掃描 QR Code 打開這個網頁" width={160} height={160}
+            className="w-36 h-36 sm:w-40 sm:h-40 rounded-xl border-2 border-ink/10 bg-white p-2" />
+          <figcaption className="mt-2 text-center">
+            <span className="block font-bold">📱 掃描 QR Code，一起來體驗</span>
+            <span className="block text-xs text-ink-muted">meal.dorowu.cc</span>
+          </figcaption>
+        </figure>
+
+        <p className="text-center text-xs text-ink-muted mt-4">熱量為約略值，實際依份量與做法不同。</p>
       </div>
     </main>
   )
