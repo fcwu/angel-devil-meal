@@ -65,6 +65,7 @@ export const ANGEL_FOODS: Food[] = [
   { id: 'tea', name: '無糖茶', emoji: '🍵', portion: '1 杯', kcal: 0, group: 'drink' },
   { id: 'coffee', name: '咖啡', emoji: '☕', portion: '黑咖啡 1 杯', kcal: 5, group: 'drink' },
   { id: 'seaweed-soup', name: '紫菜蛋花湯', emoji: '🍲', portion: '1 碗', kcal: 60, group: 'drink' },
+  { id: 'ginger-seaweed-soup', name: '薑絲紫菜湯', emoji: '🥣', portion: '不加蛋 1 碗', kcal: 20, group: 'drink' },
   { id: 'milk', name: '牛奶', emoji: '🥛', portion: '鮮奶 1 杯', kcal: 150, group: 'drink' },
   { id: 'soy-milk', name: '豆漿', emoji: '🥛', icon: 'soy-milk', portion: '無糖 1 杯', kcal: 100, group: 'drink' },
 ]
