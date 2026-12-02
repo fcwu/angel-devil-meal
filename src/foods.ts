@@ -11,6 +11,7 @@ export const FOOD_GROUPS = [
   { id: 'starch', title: '澱粉食物' },
   { id: 'protein', title: '蛋白質食物' },
   { id: 'veg', title: '蔬菜類食物' },
+  { id: 'drink', title: '飲品' },
 ] as const
 export type FoodGroup = (typeof FOOD_GROUPS)[number]['id']
 
@@ -61,6 +62,11 @@ export const ANGEL_FOODS: Food[] = [
   { id: 'tofu', name: '豆腐', emoji: '🧈', portion: '半盒', kcal: 90, group: 'protein' },
   { id: 'greens', name: '燙青菜', emoji: '🥬', portion: '1 盤', kcal: 30, group: 'veg' },
   { id: 'broccoli', name: '花椰菜', emoji: '🥦', portion: '1 盤', kcal: 35, group: 'veg' },
+  { id: 'tea', name: '無糖茶', emoji: '🍵', portion: '1 杯', kcal: 0, group: 'drink' },
+  { id: 'coffee', name: '咖啡', emoji: '☕', portion: '黑咖啡 1 杯', kcal: 5, group: 'drink' },
+  { id: 'seaweed-soup', name: '紫菜蛋花湯', emoji: '🍲', portion: '1 碗', kcal: 60, group: 'drink' },
+  { id: 'milk', name: '牛奶', emoji: '🥛', portion: '鮮奶 1 杯', kcal: 150, group: 'drink' },
+  { id: 'soy-milk', name: '豆漿', emoji: '🥛', icon: 'soy-milk', portion: '無糖 1 杯', kcal: 100, group: 'drink' },
 ]
 
 // 預設惡魔餐：漢堡 + 薯條 + 可樂

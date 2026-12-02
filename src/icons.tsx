@@ -111,6 +111,20 @@ function BrownRice() {
   )
 }
 
+function SoyMilk() {
+  // 豆漿：米色的一杯，旁邊一顆黃豆
+  return (
+    <svg viewBox="0 0 64 64" width="1.1em" height="1.1em" aria-hidden="true">
+      <path d="M14 10 L46 10 L42 58 Q30 61 18 58 Z" fill="#ffffff" stroke="#a9b6c0" strokeWidth="2.5" strokeLinejoin="round" />
+      <path d="M15.6 22 L44.4 22 L42 56 Q30 59 18 56 Z" fill="#f1e3c2" />
+      <path d="M20 27 L22 52" stroke="#ffffff" strokeWidth="2.5" strokeLinecap="round" opacity="0.8" />
+      {/* 黃豆 */}
+      <ellipse cx="52" cy="48" rx="8" ry="6.5" fill="#e9c46a" stroke="#c99a2e" strokeWidth="2" />
+      <path d="M48 47 q4 3 8 0" stroke="#c99a2e" strokeWidth="1.6" fill="none" strokeLinecap="round" />
+    </svg>
+  )
+}
+
 const ICONS = {
   'egg-whole': EggWhole,
   'egg-white': EggWhite,
@@ -119,6 +133,7 @@ const ICONS = {
   'cold-noodles': ColdNoodles,
   'rice-roll': RiceRoll,
   'brown-rice': BrownRice,
+  'soy-milk': SoyMilk,
 } as const
 
 export type IconName = keyof typeof ICONS

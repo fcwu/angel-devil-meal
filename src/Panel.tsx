@@ -99,18 +99,18 @@ export default function Panel({ side, foods, counts, total, bmr, onAdd, onRemove
 
 function FoodGrid({ foods, chip, onAdd }: { foods: Food[]; chip: string; onAdd: (id: string) => void }) {
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+    <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5 items-stretch">
       {foods.map((f) => (
         <button
           key={f.id}
           onClick={() => onAdd(f.id)}
-          className={`rounded-xl border-2 bg-white px-1.5 py-1.5 text-left transition-colors cursor-pointer ${chip}`}
+          className={`rounded-xl border-2 bg-white px-1 py-1.5 flex flex-col items-center text-center transition-colors cursor-pointer ${chip}`}
         >
-          <span className="flex items-center gap-1">
-            <span className="text-xl"><FoodIcon emoji={f.emoji} icon={f.icon} /></span>
-            <span className="text-sm font-bold truncate">{f.name}</span>
-          </span>
-          <span className="block text-xs text-ink-muted tabular-nums truncate"><b className="text-ink">{f.kcal} 卡</b>・{f.portion}</span>
+          {/* 手機上一格很窄，所以圖、名字、熱量上下排，名字可以換行 */}
+          <span className="text-2xl"><FoodIcon emoji={f.emoji} icon={f.icon} /></span>
+          <span className="text-sm font-bold leading-tight mt-0.5">{f.name}</span>
+          <span className="text-xs tabular-nums font-bold">{f.kcal} 卡</span>
+          <span className="text-[11px] leading-tight text-ink-muted">{f.portion}</span>
         </button>
       ))}
     </div>
