@@ -46,8 +46,8 @@ export default function App() {
 
   const share = async () => {
     const text = saved > 0
-      ? `我的方便餐 ${devilKcal} 大卡，換成原型食物只要 ${angelKcal} 大卡，省下 ${saved} 大卡！😇`
-      : `我的方便餐 ${devilKcal} 大卡 vs 原型食物餐 ${angelKcal} 大卡，你會怎麼選？`
+      ? `我的快樂餐 ${devilKcal} 大卡，換成原型食物只要 ${angelKcal} 大卡，省下 ${saved} 大卡！😇`
+      : `我的快樂餐 ${devilKcal} 大卡 vs 原型食物餐 ${angelKcal} 大卡，你會怎麼選？`
     const url = window.location.href
     try {
       if (navigator.share) {
@@ -118,11 +118,11 @@ export default function App() {
               </p>
               <ul className="grid sm:grid-cols-3 gap-2 text-sm sm:text-base">
                 <li className="rounded-xl bg-devil-soft px-3 py-2">
-                  🚶 方便餐要快走 <b className="text-devil">{walkTime(devilKcal)}</b> 才消耗得掉
+                  🚶 快樂餐要快走 <b className="text-devil">{walkTime(devilKcal)}</b> 才消耗得掉
                   <span className="block text-ink-muted">原型食物只要 {walkTime(angelKcal)}</span>
                 </li>
                 <li className="rounded-xl bg-devil-soft px-3 py-2">
-                  🍬 方便餐裡有 <b className="text-devil">{cubes} 顆方糖</b>
+                  🍬 快樂餐裡有 <b className="text-devil">{cubes} 顆方糖</b>
                   {cubes > 0 && (
                     <span className="block mt-1 leading-none" aria-hidden="true">
                       {Array.from({ length: Math.min(cubes, 30) }, (_, i) => (

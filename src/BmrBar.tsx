@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BMR_MAX, BMR_MIN, DEFAULT_DAILY_KCAL, calcBmr, type Sex } from './bmr'
+import { BMR_MAX, BMR_MIN, calcBmr, type Sex } from './bmr'
 
 const small =
   'min-w-0 rounded-lg border-2 border-ink/15 bg-white px-2 py-1 text-base tabular-nums text-center focus:outline-none focus:border-angel'
@@ -41,9 +41,6 @@ export default function BmrBar({ bmr, onChange }: { bmr: number | null; onChange
         </button>
       </div>
       {invalid && <p className="text-xs text-devil text-center mt-1">請輸入 {BMR_MIN}～{BMR_MAX} 之間的數字</p>}
-      {bmr === null && !invalid && (
-        <p className="text-xs text-ink-muted text-center mt-1">還沒填的話，圓圈先用一天 {DEFAULT_DAILY_KCAL} 大卡計算百分比</p>
-      )}
 
       {open && (
         <div className="mt-2 pt-2 border-t border-ink/10">

@@ -5,7 +5,7 @@ import { useCountUp } from './useCountUp'
 
 const THEME = {
   devil: {
-    title: '方便食物',
+    title: '快樂食物',
     text: 'text-devil',
     soft: 'bg-devil-soft',
     border: 'border-devil',
