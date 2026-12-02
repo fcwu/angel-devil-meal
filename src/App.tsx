@@ -27,7 +27,6 @@ const walkTime = (kcal: number) => {
 export default function App() {
   const [devil, setDevil] = useState<Counts>(DEVIL_STARTER)
   const [angel, setAngel] = useState<Counts>({})
-  const [shareMsg, setShareMsg] = useState('')
   const [bmr, setBmr] = useState<number | null>(loadBmr)
 
   const devilKcal = sum(DEVIL_FOODS, devil, (f) => f.kcal)
@@ -41,31 +40,12 @@ export default function App() {
   const reset = () => {
     setDevil({})
     setAngel({})
-    setShareMsg('')
-  }
-
-  const share = async () => {
-    const text = saved > 0
-      ? `我的快樂餐 ${devilKcal} 大卡，換成原型食物只要 ${angelKcal} 大卡，省下 ${saved} 大卡！😇`
-      : `我的快樂餐 ${devilKcal} 大卡 vs 原型食物餐 ${angelKcal} 大卡，你會怎麼選？`
-    const url = window.location.href
-    try {
-      if (navigator.share) {
-        await navigator.share({ title: '美食停看聽', text, url })
-        return
-      }
-      await navigator.clipboard.writeText(`${text}\n${url}`)
-      setShareMsg('已複製，可以貼到 LINE 分享 👍')
-    } catch {
-      /* 使用者取消分享 */
-    }
   }
 
   return (
     <main className="min-h-screen px-3 py-4 sm:px-6 sm:py-8">
       {/* 白板 */}
       <div className="max-w-4xl mx-auto rounded-3xl bg-board border-[10px] border-frame shadow-xl px-3 py-5 sm:px-8 sm:py-8">
-
         <div className="mb-4">
           <BmrBar bmr={bmr} onChange={(v) => { setBmr(v); if (v !== null) saveBmr(v) }} />
         </div>
@@ -136,15 +116,6 @@ export default function App() {
                 </li>
               </ul>
             </div>
-            <div className="mt-4 flex justify-center">
-              <button
-                onClick={share}
-                className="rounded-full border-2 border-ink/20 bg-white font-bold px-5 py-2.5 hover:border-ink/40 active:scale-95 transition cursor-pointer"
-              >
-                📤 分享結果
-              </button>
-            </div>
-            {shareMsg && <p className="text-center text-sm text-angel mt-2">{shareMsg}</p>}
           </section>
         )}
 
